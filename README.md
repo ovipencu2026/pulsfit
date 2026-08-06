@@ -87,7 +87,7 @@ health/
   sleep.js          # cronometru somn + actigrafie
   activities.js     # tracker GPS + desen traseu pe canvas
   charts.js         # grafice cu bare pe canvas
-  sw.js             # service worker (offline)
+  sw.js             # service worker (offline)  
   manifest.webmanifest
   icons/            # iconițe PWA
 ```
